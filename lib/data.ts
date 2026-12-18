@@ -105,6 +105,18 @@ export const MY_STACK = {
 
 export const PROJECTS: IProject[] = [
     {
+        title: 'LARK Helpdesk',
+        slug: 'lark-helpdesk',
+        year: 2025,
+        month: 'December',
+        description: 'Laboratory Assistance & Resolution Kit is a computer lab helpdesk demo. Students report issues by workstation, while lab assistants manage the queue, simulate remote assistance via Veyon, and export a PDF incident report for lab management.',
+        role: 'Designed and developed the student and assistant dashboards, ticket workflow, and PDF reports.',
+        techStack: ['Next.js', 'TypeScript', 'CSS', 'jsPDF'],
+        thumbnail: '/projects/thumbnail/lark.svg',
+        longThumbnail: '/projects/thumbnail/lark.svg',
+        images: [],
+    },
+    {
         title: 'WGN Sport Center Platform',
         slug: 'wgnsportcenter',
         sourceCode: 'https://github.com/FajarPrasetyo/wgnsportcenter',

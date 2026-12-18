@@ -35,6 +35,7 @@ export interface ICertificate {
 export interface IProject {
     title: string;
     year: number;
+    month?: string;
     description: string;
     role: string;
     techStack: string[];
