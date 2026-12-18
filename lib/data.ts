@@ -7,6 +7,7 @@ export const GENERAL_INFO = {
     role: 'Web Developer | Software Engineer',
     bio: "Hi! I'm Fajar. A passionate Web Developer and Software Engineer with a solid foundation in modern front-end technologies, robust back-end systems, and full-stack web solutions.",
     location: 'Bekasi / Jakarta, Indonesia',
+    gunadarmaGpa: '3.68',
     emailSubject: "Let's collaborate on a project",
     emailBody: 'Hi Fajar, I came across your portfolio and would like to connect...',
     githubProfile: 'https://github.com/FajarPrasetyo',
@@ -318,24 +319,32 @@ export const MY_EXPERIENCE = [
         title: 'Computer Lab Assistant',
         company: 'Gunadarma University',
         duration: 'Aug 2024 - Oct 2026',
+        description:
+            'Maintained and configured more than 40 lab workstations, resolved hardware, software, and network issues, and mentored students during lab sessions. Supported LSP competency assessments.',
     },
     {
         title: 'Fullstack Web Developer',
         company: 'SanKomputer',
         duration: 'Jun 2026 - Jul 2026',
+        description:
+            'Built a computer parts e-commerce application with Laravel, JavaScript, and MySQL, including catalog filters, a shopping cart, and order validation. Developed an admin dashboard for stock, orders, and sales reporting.',
     },
     {
         title: 'Fullstack Web Developer',
         company: 'WGN Sport Center',
-        duration: 'Aug 2025 - Sep 2025',
+        duration: 'Oct 2025 - Dec 2025',
+        description:
+            'Built a court reservation platform with Laravel, JavaScript, and MySQL. Implemented real-time availability, slot bookings, and payment proof uploads, plus an admin dashboard for booking approvals and scheduling.',
     },
     {
         title: 'IT Support',
         company: 'PT Malikul Mulk Abadi (SPBU 34.17112)',
-        duration: 'Feb 2023 - Jun 2025',
+        duration: 'Feb 2023 - Jun 2026',
+        description:
+            'Provided on-site and on-call IT support for gas station operations. Maintained workstations, POS printers, and local servers, handled backups, and troubleshot CCTV and network connectivity.',
     },
     {
-        title: 'Bachelor of Computer Science - Information Systems (GPA: 3.71)',
+        title: `Bachelor of Computer Science - Information Systems (GPA: ${GENERAL_INFO.gunadarmaGpa})`,
         company: 'Gunadarma University',
         duration: '2022 - 2026',
     },

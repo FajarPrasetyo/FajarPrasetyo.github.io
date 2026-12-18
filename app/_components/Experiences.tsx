@@ -58,7 +58,7 @@ const Experiences = () => {
 
                 <div className="grid gap-14">
                     {MY_EXPERIENCE.map((item) => (
-                        <div key={item.title} className="experience-item">
+                        <div key={`${item.company}-${item.title}`} className="experience-item">
                             <p className="text-xl text-muted-foreground">
                                 {item.company}
                             </p>
@@ -68,6 +68,11 @@ const Experiences = () => {
                             <p className="text-lg text-muted-foreground">
                                 {item.duration}
                             </p>
+                            {item.description && (
+                                <p className="mt-3 max-w-2xl text-lg text-muted-foreground">
+                                    {item.description}
+                                </p>
+                            )}
                         </div>
                     ))}
                 </div>
