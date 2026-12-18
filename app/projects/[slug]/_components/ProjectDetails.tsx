@@ -205,12 +205,13 @@ const ProjectDetails = ({ project }: Props) => {
                                         className="text-xs font-mono"
                                         style={{ color: 'rgba(255,255,255,0.35)' }}
                                     >
-                                        ▶ Autoplay · Loop
+                                        {project.promoAutoplay === false ? '▶ Play demo' : '▶ Autoplay · Loop'}
                                     </span>
                                 </div>
                                 <video
-                                    autoPlay
-                                    loop
+                                    autoPlay={project.promoAutoplay !== false}
+                                    loop={project.promoAutoplay !== false}
+                                    poster={project.promoAutoplay === false ? project.thumbnail : undefined}
                                     muted
                                     playsInline
                                     controls

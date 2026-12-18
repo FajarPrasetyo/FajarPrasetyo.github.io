@@ -46,4 +46,5 @@ export interface IProject {
     liveUrl?: string;
     sourceCode?: string;
     promoVideo?: string;
+    promoAutoplay?: boolean;
 }
