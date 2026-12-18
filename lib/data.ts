@@ -8,15 +8,16 @@ export const GENERAL_INFO = {
     bio: "Hi! I'm Fajar. A passionate Web Developer and Software Engineer with a solid foundation in modern front-end technologies, robust back-end systems, and full-stack web solutions.",
     location: 'Bekasi / Jakarta, Indonesia',
     gunadarmaGpa: '3.68',
-    emailSubject: "Let's collaborate on a project",
     emailBody: 'Hi Fajar, I came across your portfolio and would like to connect...',
     githubProfile: 'https://github.com/FajarPrasetyo',
     linkedinProfile: 'https://www.linkedin.com/in/fajartriprasetyo15',
+    instagramProfile: 'https://www.instagram.com/fatpsy.o/',
 };
 
 export const SOCIAL_LINKS = [
     { name: 'github', url: GENERAL_INFO.githubProfile },
     { name: 'linkedin', url: GENERAL_INFO.linkedinProfile },
+    { name: 'instagram', url: GENERAL_INFO.instagramProfile },
 ];
 
 export const MY_STACK = {

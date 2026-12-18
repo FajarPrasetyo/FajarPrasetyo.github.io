@@ -58,7 +58,9 @@ const Banner = () => {
                     <div className="flex flex-wrap items-center gap-4 mt-8 slide-up-and-fade">
                         <Button
                             as="link"
-                            href={`mailto:${GENERAL_INFO.email}?subject=${encodeURIComponent(GENERAL_INFO.emailSubject)}`}
+                            href={GENERAL_INFO.linkedinProfile}
+                            target="_blank"
+                            rel="noopener noreferrer"
                             variant="primary"
                             className="banner-button"
                         >
